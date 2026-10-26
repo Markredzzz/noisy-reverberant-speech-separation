@@ -1,0 +1,42 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+token*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Datasets and generated artifacts
+data/
+outputs/
+checkpoints/
+*.wav
+*.flac
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# Documents and editor metadata
+*.pdf
+*.doc
+*.docx
+.vscode/
+.idea/
+*:Zone.Identifier
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
+

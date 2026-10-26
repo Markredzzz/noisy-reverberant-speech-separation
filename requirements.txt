@@ -1,0 +1,17 @@
+asteroid==0.7.0
+huggingface-hub>=0.25
+librosa>=0.10
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.0
+pesq==0.0.4
+pystoi==0.4.1
+scikit-learn>=1.4
+scipy>=1.12
+soundfile>=0.12
+torch>=2.2
+torchaudio>=2.2
+tqdm>=4.66
+
+# Optional RT60 cross-check:
+# pyroomacoustics>=0.8

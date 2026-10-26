@@ -1,0 +1,6 @@
+deployment_view,stored_parameters,extra_parameters_vs_backbone,active_parameters_per_inference,active_extra_ratio_percent
+Pretrained / MultiCond Conv-TasNet,5066929,0,5066929,0.0
+MaskV1 / Modedloss,5071795,4866,5071795,0.096
+MaskV4,5263794,196865,5263794,3.885
+NewSev,5263794,196865,5263794,3.885
+CABR stored branches,10527588,393730,5263794,3.885

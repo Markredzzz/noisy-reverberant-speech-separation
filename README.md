@@ -46,7 +46,27 @@ scripts/run_newsev_pipeline.sh
 oracle_expert_selection.py                post-hoc analysis only
 requirements.txt                          direct dependencies
 requirements-lock.txt                     original environment snapshot
+results/                                  aggregate metrics and quantitative plots
 ```
+
+## Results
+
+The repository includes privacy-safe aggregate results for 3,000 paired test
+mixtures per condition. Detailed CSV tables, paired statistics, RIR acoustic
+summaries, parameter counts, and quantitative plots are under
+[`results/`](results/README.md).
+
+| Method | Mean SI-SDRi (dB) | Mean STOI | Mean PESQ-WB |
+| --- | ---: | ---: | ---: |
+| Pretrained | 5.670 | 0.708 | 1.364 |
+| MultiCond | 7.669 | 0.761 | 1.511 |
+| MultiCond-no-early | 7.834 | 0.765 | not evaluated |
+| MaskV4 | 7.796 | 0.764 | 1.516 |
+| NewSev | 7.788 | 0.765 | 1.530 |
+| CABR | 7.855 | 0.766 | 1.528 |
+
+These values are four-condition means. Condition-level results should be used
+when assessing the mild/severe trade-off.
 
 ## Data
 

@@ -1,0 +1,4 @@
+test,statistic,p_value
+Mann-Whitney U (severe > mild),2085420,0.0096672770725
+Kolmogorov-Smirnov two-sample,0.247,5.8955970875e-54
+Common-language effect size P(severe > mild),0.521355,
